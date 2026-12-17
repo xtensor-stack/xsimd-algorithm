@@ -15,7 +15,6 @@
 #include "xsimd/xsimd.hpp"
 #include "xsimd_algorithm/stl/find_if.hpp"
 
-#include <iostream>
 #include <iterator>
 
 namespace xsimd

@@ -15,9 +15,6 @@
 #include "xsimd/xsimd.hpp"
 #include "xsimd_algorithm/stl/find_if.hpp"
 
-#include <iostream>
-#include <iterator>
-
 namespace xsimd
 {
     template <class Arch = default_arch, class ContiguousIterator, class T = typename std::iterator_traits<ContiguousIterator>::value_type>

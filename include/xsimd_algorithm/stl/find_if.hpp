@@ -14,7 +14,6 @@
 
 #include "xsimd/xsimd.hpp"
 
-#include <iostream>
 #include <iterator>
 
 namespace xsimd
