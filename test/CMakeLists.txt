@@ -51,6 +51,9 @@ set(XSIMD_ALGORITHM_TESTS
     test_any_of.cpp
     test_none_of.cpp
     test_arange.cpp
+    test_find.cpp
+    test_find_if.cpp
+    test_find_if_not.cpp
     test_map.cpp
     test_iterator.cpp
     test_math.cpp
@@ -58,6 +61,8 @@ set(XSIMD_ALGORITHM_TESTS
     test_transform.cpp
     test_max_element.cpp
     test_min_element.cpp
+    test_count.cpp
+    test_count_if.cpp
 )
 
 add_executable(test_xsimd_algorithm ${XSIMD_ALGORITHM_TESTS})

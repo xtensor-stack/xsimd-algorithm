@@ -22,6 +22,8 @@ set(XSIMD_ALGORITHM_BENCHMARKS
     bench_map.cpp
     bench_of.cpp
     bench_min_max.cpp
+    bench_count.cpp
+    bench_find.cpp
 )
 
 add_executable(benchmark_xsimd_algorithm ${XSIMD_ALGORITHM_BENCHMARKS})

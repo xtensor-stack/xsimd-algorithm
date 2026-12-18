@@ -18,6 +18,12 @@
 #include "xsimd_algorithm/stl/max_element.hpp"
 #include "xsimd_algorithm/stl/min_element.hpp"
 //#include "xsimd_algorithm/stl/none_of.hpp"
+#include "xsimd_algorithm/stl/count.hpp"
+#include "xsimd_algorithm/stl/count_if.hpp"
+#include "xsimd_algorithm/stl/find.hpp"
+#include "xsimd_algorithm/stl/find_if.hpp"
+#include "xsimd_algorithm/stl/find_if_not.hpp"
+#include "xsimd_algorithm/stl/none_of.hpp"
 #include "xsimd_algorithm/stl/reduce.hpp"
 #include "xsimd_algorithm/stl/transform.hpp"
 
