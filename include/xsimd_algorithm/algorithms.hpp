@@ -15,7 +15,10 @@
 #include "xsimd_algorithm/stl/all_of.hpp"
 #include "xsimd_algorithm/stl/any_of.hpp"
 #include "xsimd_algorithm/stl/arange.hpp"
-//#include "xsimd_algorithm/stl/none_of.hpp"
+#include "xsimd_algorithm/stl/find.hpp"
+#include "xsimd_algorithm/stl/find_if.hpp"
+#include "xsimd_algorithm/stl/find_if_not.hpp"
+#include "xsimd_algorithm/stl/none_of.hpp"
 #include "xsimd_algorithm/stl/reduce.hpp"
 #include "xsimd_algorithm/stl/transform.hpp"
 
