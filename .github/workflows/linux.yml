@@ -21,11 +21,11 @@ jobs:
           - { compiler: 'gcc',   version: '13', flags: 'avx512vbmi' }
           - { compiler: 'gcc',   version: '14', flags: 'avx512vbmi2' }
           - { compiler: 'gcc',   version: '13', flags: 'avx512vnni' }
-          - { compiler: 'clang', version: '16',  flags: 'force_no_instr_set' }
-          - { compiler: 'clang', version: '16', flags: 'default' }
-          - { compiler: 'clang', version: '17', flags: 'avx' }
-          - { compiler: 'clang', version: '17', flags: 'sse3' }
-          - { compiler: 'clang', version: '18', flags: 'avx512' }
+          - { compiler: 'clang', version: '17',  flags: 'force_no_instr_set' }
+          - { compiler: 'clang', version: '18', flags: 'default' }
+          - { compiler: 'clang', version: '19', flags: 'avx' }
+          - { compiler: 'clang', version: '20', flags: 'sse3' }
+          - { compiler: 'clang', version: '21', flags: 'avx512' }
     steps:
     - name: Setup compiler
       uses: xtensor-stack/xsimd/.github/actions/setup-compiler-apt@master
